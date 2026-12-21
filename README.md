@@ -145,3 +145,7 @@ The 3.0.0 checks were run on Windows with PowerShell 7.6.0 and installed Windows
 PowerShell 5.1. Earlier 7.x minors and application-specific operations are not
 exhaustively tested. Historical failure frequencies in the maintenance appendix
 are inherited evidence, not fresh measurements or success-rate claims.
+
+## License
+
+[MIT + NO CLAUDE (MITNC-1.0)](LICENSE)
